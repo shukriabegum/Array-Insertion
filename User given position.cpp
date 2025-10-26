@@ -17,7 +17,7 @@ int main()
     cin>>pos;
     while(pos<1||pos>n+1)
     {
-        cout<<"Invalid Position";
+        cout<<"Invalid Position"<<endl;
         cout<<"Enter position:";
         cin>>pos;
 
@@ -48,5 +48,6 @@ int main()
 
 getch();
 }
+
 
 
